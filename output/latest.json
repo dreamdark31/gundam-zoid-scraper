@@ -1,39 +1,36 @@
 {
-  "generated_at": "2026-12-08T23:59:12.360978+00:00",
+  "generated_at": "2026-12-10T04:00:46.934376+00:00",
   "cheapest_by_category": {
     "gundam": {
       "site": "eBay",
       "site_type": "marketplace",
       "ships_from": "us",
-      "title": "Gundam (GD05) - Wing Gundam Zero (EW) - GD05-067 LR",
-      "price": 1.49,
-      "shipping": null,
+      "title": "Unicorn Gundam 02 Banshee ST12-006 LR - Starter Deck 12: Raging Onslaught",
+      "price": 2.13,
+      "shipping": 0.0,
       "pickup": false,
       "currency": "USD",
       "condition": "Ungraded",
-      "url": "https://www.ebay.com/itm/137982995389?_skw=gundam&hash=item20206d6bbd:g:-TMAAeSw8gFrEQ91",
-      "image_url": "https://i.ebayimg.com/images/g/-TMAAeSw8gFrEQ91/s-l225.jpg",
+      "url": "https://www.ebay.com/itm/128154409436?_skw=gundam&hash=item1dd69919dc:g:UAQAAeSwuRxq3RY3&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7li50652CxTo%2FWfOy58aXQHnqTxLj448Dvpg2l5MJNY4Nax%2FKAZNdLGmwO46DtyQBhzW4Ycc99RxZQO9MOsI1DSXSrrWhH845Phxw6mL%2B8j0AyZqzkBI5b8Fr3CBHelOqu4wnZIbF0sOEEAca4Jn%2FkG9RciMIYNZZSwzinMJNxTYJT7eiqkoWREyDzaqHxJw%2Fll9fb1f4%2BvvFY2ufwr3GV3AU0uOcnGHl8UUzwF8R%2FkLx3ksqL0Un1qYwNW0hOvNo996IwsRrCMb7qJI1IZy7yV",
+      "image_url": "https://i.ebayimg.com/images/g/UAQAAeSwuRxq3RY3/s-l225.jpg",
       "metadata_text": "CCG Individual Cards Toys & Hobbies Collectible Card Games",
       "category": "gundam",
       "query": "gundam",
       "product_type": "cards"
     },
     "zoid": {
-      "site": "eBay",
-      "site_type": "marketplace",
-      "ships_from": "us",
-      "title": "Zoids Gordos RBoz-G04 Double Canon + Surface to Air Double Cannon (1983, Tomy)",
-      "price": 3.38,
+      "site": "Plaza Japan",
+      "site_type": "retailer",
+      "title": "Kotobukiya HMM Zoids 1/72 Customize Parts Pile Bunker Unit Plastic Model",
+      "price": 7.85,
       "shipping": null,
-      "pickup": false,
       "currency": "USD",
-      "condition": "Used",
-      "url": "https://www.ebay.com/itm/267867272026?_skw=zoids&hash=item3e5e22335a:g:hTYAAOSwMXVnMkYV",
-      "image_url": "https://i.ebayimg.com/images/g/hTYAAOSwMXVnMkYV/s-l225.jpg",
-      "metadata_text": "Action Figures Accessories Toys & Hobbies Action Figures & Accessories",
+      "condition": "New",
+      "url": "https://www.plazajapan.com/4934054109340/",
+      "image_url": "https://cdn11.bigcommerce.com/s-89ffd/products/93753/images/342555/4934054109340_2ce6369db9f342f025acd62367dfacd5__98931.1638346675.350.350.jpg?c=2",
       "category": "zoid",
       "query": "zoids",
-      "product_type": "other"
+      "product_type": "model_kit"
     }
   }
 }
