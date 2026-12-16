@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:37:53.224156+00:00",
+  "generated_at": "2026-12-16T06:24:09.751987+00:00",
   "cheapest_by_category": {
     "gundam": {
       "site": "eBay",
@@ -11,7 +11,7 @@
       "pickup": false,
       "currency": "USD",
       "condition": "Ungraded",
-      "url": "https://www.ebay.com/itm/128154423570?_skw=gundam&hash=item1dd6995112:g:lEcAAeSwGY9q3Rpi&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7lxtTMlQsr%2FejLIcyeBx5GF0%2F5kj7rewKzx%2FJoEHV0otwSWXBQLBQSyX5Sj%2BdcR2fawYjiPMYJ8k6NSn77zq3W7Ryc%2FHHi6YN0oKy56dJTkAOPTRvkM0sySADREk5z9o673sfDqaMSwVpssxXwqAV7edwutRniSessggu7Qp9fU64uuCBw9vHEp%2BC0eU3kZdHQlHwJJ485siQZs93NYPekM%2FWyKl1x8%2FiQho8adaLVOsPeUlgILD593XAc7bo%2FFRY8DcVqR%2BAoOnQaQLQ%2B9eTIR",
+      "url": "https://www.ebay.com/itm/128154423570?_skw=gundam&hash=item1dd6995112:g:lEcAAeSwGY9q3Rpi&amdata=enc%3AAQAMAAAA4DjpraP0y%2FlFjxwOn%2FEnhiIJKOsGj5cUdM82gk11symCTvDyTsdn1QlkADJPOdvGSX3IHuNeEkNlttg8u%2BlOW6vLzVHjs3n98lPGagE0U0GACNeyVjH%2F%2BqLWVNdrPhFP6VcuJOP0msdSyW0W%2BlMvDK0FwmPuSB%2FFTkjGA2CuslVCXH4i8tVyQ%2FKEv1YmiMXpNBY0Fuq9f8MUFcPhA6q0uO%2Bm393Xs%2FlH3NvrgQ05INj3aDnqxQzyD8HveJqwO01qPKbkqe%2BLENsnSC9lY1WUcs14HeNlsMiXCb1tX9UEDIH0",
       "image_url": "https://i.ebayimg.com/images/g/lEcAAeSwGY9q3Rpi/s-l225.jpg",
       "metadata_text": "CCG Individual Cards Toys & Hobbies Collectible Card Games",
       "category": "gundam",
@@ -19,18 +19,21 @@
       "product_type": "cards"
     },
     "zoid": {
-      "site": "Plaza Japan",
-      "site_type": "retailer",
-      "title": "Kotobukiya HMM Zoids 1/72 Customize Parts Pile Bunker Unit Plastic Model",
-      "price": 7.81,
+      "site": "eBay",
+      "site_type": "marketplace",
+      "ships_from": "us",
+      "title": "Tomy Hasbro Zoids Liger Zero X Red Action Figure 2002 *Missing Parts* Incomplete",
+      "price": 2.52,
       "shipping": null,
+      "pickup": false,
       "currency": "USD",
-      "condition": "New",
-      "url": "https://www.plazajapan.com/4934054109340/",
-      "image_url": "https://cdn11.bigcommerce.com/s-89ffd/products/93753/images/342555/4934054109340_2ce6369db9f342f025acd62367dfacd5__98931.1638346675.350.350.jpg?c=2",
+      "condition": "Used",
+      "url": "https://www.ebay.com/itm/287780903300?_skw=zoids&hash=item4301141984:g:kvEAAOSwH0dl-msG",
+      "image_url": "https://i.ebayimg.com/images/g/kvEAAOSwH0dl-msG/s-l225.jpg",
+      "metadata_text": "Action Figures Toys & Hobbies Action Figures & Accessories",
       "category": "zoid",
       "query": "zoids",
-      "product_type": "model_kit"
+      "product_type": "other"
     }
   }
 }
