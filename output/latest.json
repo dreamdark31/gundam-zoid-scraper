@@ -1,38 +1,39 @@
 {
-  "generated_at": "2026-12-17T18:17:33.083866+00:00",
+  "generated_at": "2026-12-18T18:03:17.296929+00:00",
   "cheapest_by_category": {
     "gundam": {
-      "site": "USA Gundam Store",
-      "site_type": "retailer",
+      "site": "eBay",
+      "site_type": "marketplace",
       "ships_from": "us",
-      "title": "Gundam Decal 18 - Gundam Seed Series",
-      "price": 2.31,
-      "shipping": null,
+      "title": "Gundam Card Game Tallgeese Token [ST02 - T-005] Near Mint - EN",
+      "price": 1.99,
+      "shipping": 0.0,
+      "pickup": false,
       "currency": "USD",
-      "condition": "New",
-      "url": "https://www.usagundamstore.com/products/gundam-decal-18-gundam-seed-series",
-      "image_url": "https://cdn.shopify.com/s/files/1/0727/8355/products/056d62326e88a0c0c6f0e6a155aa37ec.image.358x500_600x600.jpg?v=1762199162",
-      "metadata_text": "decal in-stock detail best-selling-products newest-products new-kits sale-items Clearout Decal IS OnSale:Sale Sale clearout decal is onsale:sale sale",
+      "condition": "Ungraded",
+      "url": "https://www.ebay.com/itm/147540904787?_skw=gundam&hash=item225a1f8b53:g:PoEAAeSw5UBrI-Zs",
+      "image_url": "https://i.ebayimg.com/images/g/PoEAAeSw5UBrI-Zs/s-l225.jpg",
+      "metadata_text": "CCG Individual Cards Toys & Hobbies Collectible Card Games",
       "category": "gundam",
       "query": "gundam",
-      "product_type": "model_kit"
+      "product_type": "cards"
     },
     "zoid": {
       "site": "eBay",
       "site_type": "marketplace",
-      "ships_from": "us",
-      "title": "Tomy Hasbro Zoids Liger Zero X Red Action Figure 2002 *Missing Parts* Incomplete",
-      "price": 2.27,
-      "shipping": null,
+      "ships_from": "international",
+      "title": "Zoids-Custom SHIELD/BLADE LIGER TAIL UPGRADE parts - Zoids Motoys",
+      "price": 5.0,
+      "shipping": 15.0,
       "pickup": false,
       "currency": "USD",
-      "condition": "Used",
-      "url": "https://www.ebay.com/itm/287780903300?_skw=zoids&hash=item4301141984:g:kvEAAOSwH0dl-msG",
-      "image_url": "https://i.ebayimg.com/images/g/kvEAAOSwH0dl-msG/s-l225.jpg",
-      "metadata_text": "Action Figures Toys & Hobbies Action Figures & Accessories",
+      "condition": "New",
+      "url": "https://www.ebay.com/itm/860204113888?_skw=zoids&hash=itemc848291fe0:g:afIAAeSwUsdrEv0s",
+      "image_url": "https://i.ebayimg.com/images/g/afIAAeSwUsdrEv0s/s-l225.jpg",
+      "metadata_text": "Figures Toys & Hobbies Models & Kits",
       "category": "zoid",
       "query": "zoids",
-      "product_type": "other"
+      "product_type": "model_kit"
     }
   }
 }
