@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:02:38.975588+00:00",
+  "generated_at": "2026-12-31T20:28:52.545682+00:00",
   "cheapest_by_category": {
     "gundam": {
       "site": "eBay",
@@ -19,15 +19,18 @@
       "product_type": "cards"
     },
     "zoid": {
-      "site": "Plaza Japan",
-      "site_type": "retailer",
-      "title": "Kotobukiya HMM Zoids 1/72 Customize Parts Pile Bunker Unit Plastic Model",
-      "price": 7.77,
-      "shipping": null,
+      "site": "eBay",
+      "site_type": "marketplace",
+      "ships_from": "international",
+      "title": "Zoids-Custom RMZ  SHIELD/BLADE LIGER TAIL UPGRADE parts- Zoids Motoys",
+      "price": 5.0,
+      "shipping": 15.0,
+      "pickup": false,
       "currency": "USD",
       "condition": "New",
-      "url": "https://www.plazajapan.com/4934054109340/",
-      "image_url": "https://cdn11.bigcommerce.com/s-89ffd/products/93753/images/342555/4934054109340_2ce6369db9f342f025acd62367dfacd5__98931.1638346675.350.350.jpg?c=2",
+      "url": "https://www.ebay.com/itm/860237829932?_skw=zoids&hash=itemc84a2b972c:g:5dIAAeSwOvZrKLS8",
+      "image_url": "https://i.ebayimg.com/images/g/5dIAAeSwOvZrKLS8/s-l225.jpg",
+      "metadata_text": "Figures Toys & Hobbies Models & Kits",
       "category": "zoid",
       "query": "zoids",
       "product_type": "model_kit"
